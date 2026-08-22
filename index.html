@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#79d600">
+  <meta name="description" content="Lawn & Yard Care — affordable service, reliable results.">
+  <title>Lawn & Yard Care | Estimates</title>
+  <style>
+    :root{--green:#79d600;--green2:#55a900;--bg:#070907;--card:#101410;--line:#315a20;--text:#f5f7f3;--muted:#aab4a6}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#050705,#0b100a);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{max-width:1050px;margin:auto;padding:0 18px}
+    header{position:sticky;top:0;z-index:20;background:rgba(5,7,5,.92);backdrop-filter:blur(12px);border-bottom:1px solid #1c2d18}
+    .nav{display:flex;align-items:center;justify-content:space-between;min-height:64px}.brand{font-weight:950;letter-spacing:2px;color:var(--green);font-size:19px}.navlinks{display:flex;gap:18px;font-size:14px;color:#d9e1d6}
+    .hero{padding:54px 0 35px;text-align:center}.eyebrow{color:var(--green);font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(42px,11vw,82px);line-height:.9;margin:10px 0;color:var(--green);letter-spacing:3px}.hero h2{margin:14px 0 10px;font-size:clamp(20px,5vw,34px)}.hero p{color:var(--muted);max-width:650px;margin:0 auto 24px}
+    .buttons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.btn{border:1px solid var(--green);border-radius:14px;padding:13px 18px;font-weight:850;cursor:pointer;background:var(--green);color:#061000}.btn.secondary{background:transparent;color:var(--text)}
+    section{padding:34px 0}.section-title{text-align:center;margin-bottom:20px}.section-title h3{font-size:29px;margin:0 0 6px}.section-title p{margin:0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:linear-gradient(180deg,#111711,#0b0f0b);border:1px solid var(--line);border-radius:20px;padding:18px}.card h4{margin:0 0 12px;font-size:20px}.price-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #1b2818}.price-row:last-child{border-bottom:0}.price{font-weight:900;color:var(--green)}
+    .estimate{display:grid;grid-template-columns:1fr 1fr;gap:18px}.control{margin:10px 0}.control label{display:block;font-weight:750;margin-bottom:7px}.control select,.control input,.control textarea{width:100%;border:1px solid #334632;background:#080b08;color:#fff;border-radius:12px;padding:13px;font:inherit}.control textarea{min-height:90px;resize:vertical}.total{font-size:42px;font-weight:950;color:var(--green);margin:8px 0}.breakdown{margin-top:12px}.line{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #1b2818}.muted{color:var(--muted)}
+    .upload{border:2px dashed #3f6331;border-radius:18px;padding:18px;text-align:center;background:#0b100b}.upload input{width:100%;margin:10px 0}.preview{width:100%;max-height:330px;object-fit:cover;border-radius:14px;display:none}.status{padding:10px 12px;border-radius:12px;background:#111711;color:#c9d2c5;margin:10px 0;display:none}.notice{font-size:13px;color:#9eaa9a;margin-top:9px}.result{display:none;margin-top:14px}
+    .gallery img{width:100%;border-radius:18px;border:1px solid var(--line);max-height:420px;object-fit:cover}.footer{border-top:1px solid #1b2818;padding:28px 0 50px;text-align:center;color:var(--muted)}
+    @media(max-width:760px){.navlinks a:not(:last-child){display:none}.grid,.estimate{grid-template-columns:1fr}.hero{padding-top:40px}.wrap{padding:0 14px}.btn{width:100%}.buttons{display:grid}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">LAWN & YARD CARE</div><nav class="navlinks"><a href="#prices">Prices</a><a href="#estimate">Estimate</a><a href="#photo">AI Photo</a></nav></div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Affordable Service • Reliable Results</div>
+  <h1>LAWN</h1><h2>Professional Yard Care Estimates</h2>
+  <p>Choose your services for an instant estimate, or optionally upload a yard photo for an AI-assisted estimate based on your pricing menu.</p>
+  <div class="buttons"><a class="btn" href="#estimate">Get an Estimate</a><a class="btn secondary" href="#photo">Try AI Photo Estimate</a></div>
+</div></section>
+
+<section id="prices"><div class="wrap"><div class="section-title"><h3>Your Pricing Menu</h3><p>Prices are calculated from your supplied menu.</p></div>
+<div class="grid">
+  <div class="card"><h4>🌱 Lawn Mowing & Edging</h4><div class="price-row"><span>Weekly</span><span class="price">$25</span></div><div class="price-row"><span>Bi-weekly</span><span class="price">$52.50</span></div><div class="price-row"><span>Monthly</span><span class="price">$80</span></div></div>
+  <div class="card"><h4>✂️ Bush Trimming</h4><div class="price-row"><span>Medium / visit</span><span class="price">$15</span></div><div class="price-row"><span>Large / visit</span><span class="price">$25</span></div></div>
+  <div class="card"><h4>🌿 Weed Removal</h4><div class="price-row"><span>Small / visit</span><span class="price">$15</span></div><div class="price-row"><span>Medium / visit</span><span class="price">$35</span></div><div class="price-row"><span>Large / visit</span><span class="price">$45</span></div></div>
+  <div class="card"><h4>🍂 Leaf Raking</h4><div class="price-row"><span>Small / visit</span><span class="price">$15</span></div><div class="price-row"><span>Medium / visit</span><span class="price">$35</span></div><div class="price-row"><span>Large / visit</span><span class="price">$50</span></div></div>
+  <div class="card"><h4>💨 Blowing Surfaces</h4><div class="price-row"><span>Medium / visit</span><span class="price">$15</span></div><div class="price-row"><span>Large / visit</span><span class="price">$30</span></div></div>
+  <div class="card"><h4>🧹 Seasonal Cleanups</h4><div class="price-row"><span>One time</span><span class="price">$125</span></div></div>
+</div></div></section>
+
+<section id="estimate"><div class="wrap"><div class="section-title"><h3>Manual Estimate</h3><p>Works even when AI is turned off.</p></div>
+<div class="estimate">
+  <div class="card">
+    <div class="control"><label>Service</label><select id="service">
+      <option value="bush">Bush Trimming</option><option value="weeds">Weed Removal</option><option value="leaves">Leaf Raking</option><option value="blowing">Blowing Surfaces</option><option value="seasonal">Seasonal Cleanup</option><option value="mowing">Lawn Mowing & Edging</option>
+    </select></div>
+    <div class="control"><label>Size / frequency</label><select id="size"></select></div>
+    <button class="btn" id="add">Add Service</button>
+    <div class="breakdown" id="manualLines"></div>
+  </div>
+  <div class="card"><div class="muted">Current estimate</div><div class="total" id="manualTotal">$0.00</div><p class="muted">This is an estimate based on your menu and the options selected.</p><button class="btn secondary" id="clear">Clear estimate</button></div>
+</div></div></section>
+
+<section id="photo"><div class="wrap"><div class="section-title"><h3>Optional AI Photo Estimate</h3><p>Upload a photo and let OpenAI identify visible work. Your server applies your prices.</p></div>
+<div class="estimate">
+  <div class="card">
+    <div class="upload"><strong>Upload a clear yard/work photo</strong><input id="photoInput" type="file" accept="image/*" capture="environment"><img id="preview" class="preview" alt="Yard preview"></div>
+    <div class="control"><label>Customer notes (optional)</label><textarea id="notes" placeholder="Example: I want this done one time and hauled away."></textarea></div>
+    <button class="btn" id="aiBtn">Analyze Photo & Calculate Estimate</button>
+    <div id="aiStatus" class="status"></div>
+    <div class="notice">AI is optional. If the server has no OpenAI key configured, this button stays unavailable and the manual estimator still works.</div>
+  </div>
+  <div class="card result" id="aiResult">
+    <div class="muted">AI estimate</div><div class="total" id="aiTotal">$0.00</div><p id="aiSummary"></p><div id="aiLines" class="breakdown"></div><p class="muted" id="aiConfidence"></p><div id="aiQuestions"></div>
+  </div>
+</div></div></section>
+
+<section><div class="wrap"><div class="section-title"><h3>Example Work Photo</h3><p>Use real job photos to help customers understand the kind of work you handle.</p></div><div class="gallery"><img src="/images/sample-yard.jpg" alt="Example yard trimming and cleanup work"></div></div></section>
+
+<section id="request"><div class="wrap"><div class="section-title"><h3>Request Service</h3><p>Send the estimate details to your business workflow.</p></div>
+<div class="card">
+  <div class="grid"><div class="control"><label>Name</label><input id="name" placeholder="Customer name"></div><div class="control"><label>Phone or email</label><input id="contact" placeholder="Contact information"></div></div>
+  <div class="control"><label>Job notes</label><textarea id="jobNotes" placeholder="Describe anything the photos don't show."></textarea></div>
+  <button class="btn" id="copyRequest">Copy Request Details</button>
+  <p class="notice">This starter version copies the request to the customer's clipboard. Connect your preferred form/email service later for automatic submissions.</p>
+</div></div></section>
+</main>
+<footer class="footer"><div class="wrap"><strong>LAWN & YARD CARE</strong><br>Affordable Service • Reliable Results<br><small>Owner/Operator: Nyle Puerto</small></div></footer>
+
+<script>
+const options = {
+  bush: [["medium","Medium — $15"],["large","Large — $25"]],
+  weeds: [["small","Small — $15"],["medium","Medium — $35"],["large","Large — $45"]],
+  leaves: [["small","Small — $15"],["medium","Medium — $35"],["large","Large — $50"]],
+  blowing: [["medium","Medium — $15"],["large","Large — $30"]],
+  seasonal: [["oneTime","One time — $125"]],
+  mowing: [["weekly","Weekly — $25"],["biweekly","Bi-weekly — $52.50"],["monthly","Monthly — $80"]]
+};
+const prices = {
+  bush:{medium:15,large:25}, weeds:{small:15,medium:35,large:45},
+  leaves:{small:15,medium:35,large:50}, blowing:{medium:15,large:30},
+  seasonal:{oneTime:125}, mowing:{weekly:25,biweekly:52.5,monthly:80}
+};
+const names = {bush:"Bush Trimming",weeds:"Weed Removal",leaves:"Leaf Raking",blowing:"Blowing Surfaces",seasonal:"Seasonal Cleanup",mowing:"Lawn Mowing & Edging"};
+let cart=[];
+const serviceEl=document.getElementById("service"), sizeEl=document.getElementById("size");
+function refreshSizes(){sizeEl.innerHTML=options[serviceEl.value].map(([v,t])=>`<option value="${v}">${t}</option>`).join("")}
+serviceEl.addEventListener("change",refreshSizes); refreshSizes();
+function renderCart(){
+  const lines=document.getElementById("manualLines"); lines.innerHTML="";
+  let total=0;
+  cart.forEach((x,i)=>{total+=x.price; const d=document.createElement("div"); d.className="line"; d.innerHTML=`<span>${x.label}</span><button class="btn secondary" style="padding:6px 9px" data-i="${i}">Remove</button>`; lines.appendChild(d)});
+  lines.querySelectorAll("button").forEach(b=>b.onclick=()=>{cart.splice(Number(b.dataset.i),1);renderCart()});
+  document.getElementById("manualTotal").textContent="$"+total.toFixed(2);
+}
+document.getElementById("add").onclick=()=>{const s=serviceEl.value,z=sizeEl.value;cart.push({label:`${names[s]} — ${z}`,price:prices[s][z]});renderCart()};
+document.getElementById("clear").onclick=()=>{cart=[];renderCart()};
+
+const input=document.getElementById("photoInput"), preview=document.getElementById("preview"), aiBtn=document.getElementById("aiBtn");
+let imageData="";
+input.onchange=()=>{const f=input.files[0];if(!f)return;if(f.size>8*1024*1024){alert("Please choose an image under 8 MB.");input.value="";return}const r=new FileReader();r.onload=()=>{imageData=r.result;preview.src=imageData;preview.style.display="block"};r.readAsDataURL(f)};
+(async()=>{try{const r=await fetch("/api/status");const d=await r.json();if(!d.aiAvailable){aiBtn.disabled=true;aiBtn.textContent="AI Photo Estimate Not Configured"}}catch{}})();
+document.getElementById("aiBtn").onclick=async()=>{
+  if(!imageData){alert("Upload a yard photo first.");return}
+  const status=document.getElementById("aiStatus"); status.style.display="block"; status.textContent="Analyzing photo and calculating your menu prices…"; aiBtn.disabled=true;
+  try{
+    const r=await fetch("/api/estimate",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({image:imageData,notes:document.getElementById("notes").value})});
+    const d=await r.json(); if(!r.ok) throw new Error(d.error||"Estimate failed");
+    document.getElementById("aiResult").style.display="block";document.getElementById("aiTotal").textContent="$"+Number(d.total).toFixed(2);
+    document.getElementById("aiSummary").textContent=d.ai.summary;
+    document.getElementById("aiConfidence").textContent="Confidence: "+d.ai.confidence;
+    document.getElementById("aiLines").innerHTML=d.breakdown.length?d.breakdown.map(x=>`<div class="line"><span>${x.label}</span><strong>$${Number(x.price).toFixed(2)}</strong></div>`).join(""):"No billable services confidently identified.";
+    document.getElementById("aiQuestions").innerHTML=(d.ai.questions||[]).map(q=>`<div class="notice">Question: ${q}</div>`).join("");
+    status.textContent="Estimate ready.";
+  }catch(e){status.textContent=e.message;document.getElementById("aiResult").style.display="none"}
+  finally{aiBtn.disabled=false}
+};
+document.getElementById("copyRequest").onclick=async()=>{
+  const text=`LAWN & YARD CARE — SERVICE REQUEST
+Name: ${document.getElementById("name").value}
+Contact: ${document.getElementById("contact").value}
+Manual estimate: ${document.getElementById("manualTotal").textContent}
+Job notes: ${document.getElementById("jobNotes").value}
+AI estimate: ${document.getElementById("aiTotal").textContent}`;
+  await navigator.clipboard.writeText(text); alert("Request details copied.");
+};
+</script>
+</body>
+</html>
